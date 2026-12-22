@@ -3,7 +3,11 @@
 # =====================================================================
 library(cbsodataR)
 
-cbs_raw <- read.csv("data/cbs_37360ned_raw.csv")   # saved in step 5e.1
+if (!file.exists("data/cbs_37360ned_raw.csv")) {
+  cbs_raw <- cbs_add_label_columns(cbs_get_data("37360ned"))
+  write.csv(cbs_raw, "data/cbs_37360ned_raw.csv", row.names = FALSE)
+}
+cbs_raw <- read.csv("data/cbs_37360ned_raw.csv")
 
 v_period  <- "2025"
 p_male    <- 537 / 773                              # TIM-HF2 usual care, Table 1 (69%)
