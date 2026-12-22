@@ -1,0 +1,11 @@
+"Scenario","Inc_cost","Inc_QALY","ICER"
+"Base case",9773,0.7184,13603
+"No discounting",12306,0.8395,14659
+"Time horizon 1 year (trial duration)",894,0.008,112013
+"Time horizon 15 years (halfway)",8733,0.5717,15275
+"HR death after admission 3.15 (Solomon Table 2)",9792,0.7142,13710
+"Telemonitoring cost EUR 114/month (Sydow 2022)",7674,0.7184,10682
+"Telemonitoring cost EUR 274/month (Mokri high)",21104,0.7184,29375
+"Admission rate 0.30 (Mokri-derived)",11213,0.7127,15733
+"Admission rate 0.69 (TIM-HF2-derived)",8330,0.7236,11511
+"Effect wanes over 3 years (Mokri et al.)",10232,0.1886,54237
