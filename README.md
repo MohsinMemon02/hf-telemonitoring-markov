@@ -263,3 +263,5 @@ Grustam et al. (telemonitoring cost) and Kansal et al. (utility decrement) are c
 ## Acknowledgements
 
 Model structure adapted from the DARTH workgroup's introductory cohort state-transition tutorial ([DARTH-git/cohort-modeling-tutorial-intro](https://github.com/DARTH-git/cohort-modeling-tutorial-intro)).
+
+Model development was supported by an AI assistant (Claude, Anthropic), which helped with code drafting, literature retrieval and independent re-calculation of results. All code, inputs, sources and results were checked by the author, who takes full responsibility for the work.
