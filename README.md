@@ -1,5 +1,7 @@
 # Cost-effectiveness of home telemonitoring for heart failure: a Markov cohort model in R
 
+DOI https://doi.org/10.5281/zenodo.25535011
+
 A lifetime Markov cohort model comparing **non-invasive home telemonitoring** with **usual care** for adults with heart failure (HF), adapted to the Netherlands. Built in R from the structure of the DARTH cohort-modelling tutorial, with deterministic, probabilistic and scenario analyses, an expected value of perfect information (EVPI) analysis, and automated validation tests.
 
 > **Status:** independent portfolio project (December 2026). Not peer reviewed. All inputs come from published sources; derived and calibrated values are documented below.
@@ -250,7 +252,7 @@ hf-telemonitoring-markov/
 ## Licence
 
 Code is released under the [MIT licence](LICENSE.md). If you use or adapt this model, please cite:
-Memon MM. Cost-effectiveness of home telemonitoring for heart failure: a Markov cohort model in R. GitHub; 2026. https://github.com/MohsinMemon02/hf-telemonitoring-markov
+Memon MM. Cost-effectiveness of home telemonitoring for heart failure: a Markov cohort model in R (v1.0.0). Zenodo; 2026. https://doi.org/10.5281/zenodo.25535011
 
 ## References
 
