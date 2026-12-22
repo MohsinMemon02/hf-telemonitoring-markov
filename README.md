@@ -246,6 +246,12 @@ hf-telemonitoring-markov/
 
 ---
 
+
+## Licence
+
+Code is released under the [MIT licence](LICENSE.md). If you use or adapt this model, please cite:
+Memon MM. Cost-effectiveness of home telemonitoring for heart failure: a Markov cohort model in R. GitHub; 2026. https://github.com/MohsinMemon02/hf-telemonitoring-markov
+
 ## References
 
 1. Alarid-Escudero F, Krijkamp EM, Enns EA, et al. An introductory tutorial on cohort state-transition models in R using a cost-effectiveness analysis example. *Med Decis Making* 2023;43(1):3–20.
